@@ -1,0 +1,18 @@
+<!-- index.html — Street Five-a-Side: page shell, HUD frame and module loading for the street football game. -->
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>街头五人制 · Street Five-a-Side</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="wrap">
+  <canvas id="court" width="1152" height="720" aria-label="街头五人制足球游戏画面"></canvas>
+  <p id="fallback-hint">键盘：WASD/方向键移动 · Shift 疾跑 · 按住空格蓄力射门 · J 传球 · Q 换人 · P 暂停 · M 静音</p>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

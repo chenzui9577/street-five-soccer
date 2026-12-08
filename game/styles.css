@@ -1,0 +1,22 @@
+/* styles.css — Street Five-a-Side: page backdrop, canvas frame and responsive scaling. */
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(1200px 600px at 50% 20%, #2c2a4a 0%, #14131f 62%, #0b0b12 100%);
+  font-family: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif;
+  color: #e6eaf2;
+}
+#wrap { text-align: center; padding: 18px 10px 8px; }
+canvas {
+  width: min(96vw, 1152px);
+  height: auto;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.09);
+  background: #20301f;
+}
+#fallback-hint { margin: 10px 0 4px; font-size: 13px; color: #9aa3b8; }
